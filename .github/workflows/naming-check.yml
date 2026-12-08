@@ -8,7 +8,11 @@ name: Naming checks
 # checks out or runs code from the pull request: it only reads its title
 # and branch name.
 
+# Other repositories do not inherit this workflow. They call it from their own
+# .github/workflows/ folder: see workflow-templates/naming-check.yml.
+
 on:
+  workflow_call:
   pull_request_target:
     types: [opened, edited, synchronize, reopened]
   issues:
@@ -38,9 +42,9 @@ jobs:
             if (pr.user.type === 'Bot') return;
 
             // Allowed types and scopes. Keep them in sync with CONTRIBUTING.md.
-            const types = 'feat|fix|docs|spec|refactor|test|chore|ci|perf';
-            const scopes = 'app|desktop|core|backend|specs|docs|ci|deps';
-            const branchTypes = 'feat|fix|docs|spec|refactor|test|chore|ci|hotfix';
+            const types = 'feat|fix|docs|refactor|test|chore|ci|perf';
+            const scopes = 'app|desktop|core|backend|docs|ci|deps';
+            const branchTypes = 'feat|fix|docs|refactor|test|chore|ci|hotfix';
 
             const titleRegex = new RegExp(`^(${types})(\\((${scopes})\\))?!?: \\S.*$`);
             const branchRegex = new RegExp(`^(${branchTypes})\\/\\d+-[a-z0-9]+(-[a-z0-9]+)*$`);
@@ -117,7 +121,7 @@ jobs:
             if (issue.user.type === 'Bot') return;
 
             // Allowed prefixes. Keep them in sync with the "title" field of your issue templates.
-            const prefixes = ['Bug', 'Feature', 'Improvement', 'Docs', 'Spec'];
+            const prefixes = ['Bug', 'Feature', 'Improvement', 'Docs'];
             const titleRegex = new RegExp(`^\\[(${prefixes.join('|')})\\] \\S.*$`);
             const titleOk = titleRegex.test(issue.title);
 
