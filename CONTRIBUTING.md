@@ -28,7 +28,7 @@ Please read and follow our [Code of Conduct](https://github.com/diakonia-labs/.g
 
 ## Security
 
-Do not report vulnerabilities in public issues. Contact [the security team](mailto:diakonia-labs@gmail.com) privately with reproduction details.
+Do not report vulnerabilities in public issues. Contact [the security team](mailto:diakonia.labs@gmail.com) privately with reproduction details.
 
 ## Ways to contribute
 
@@ -57,7 +57,6 @@ Issue titles are checked automatically. If the format is wrong, you will get a c
 | `[Feature]` | A new feature | `[Feature] Record attendance with a QR code` |
 | `[Improvement]` | An improvement to an existing feature | `[Improvement] Sort the members list by last name` |
 | `[Docs]` | Documentation | `[Docs] Add a self-hosting guide` |
-| `[Spec]` | A new spec or a change to an existing spec | `[Spec] Define roles and permissions for v1` |
 
 ## Development setup
 
@@ -80,7 +79,6 @@ If you are an external contributor, create the branch in your fork.
 | `feat/` | New feature | `feat/42-qr-invitations` |
 | `fix/` | Bug fix | `fix/57-sync-duplicates-members` |
 | `docs/` | Documentation | `docs/12-installation-guide` |
-| `spec/` | New specs or changes to specs | `spec/30-roles-and-permissions` |
 | `refactor/` | Internal changes that don't alter behavior | `refactor/61-core-queries` |
 | `test/` | Tests | `test/44-invitation-tests` |
 | `chore/` | Maintenance and dependencies | `chore/70-update-expo` |
@@ -110,7 +108,6 @@ Pull request titles are checked automatically, and a pull request can't be merge
 | `feat` | New feature | `feat(app): add attendance screen` |
 | `fix` | Bug fix (also for hotfixes) | `fix(core): prevent duplicate members after syncing` |
 | `docs` | Documentation | `docs: add installation guide` |
-| `spec` | New specs or changes to specs | `spec(specs): define roles and permissions` |
 | `refactor` | Internal changes that don't alter behavior | `refactor(core): simplify member queries` |
 | `test` | Tests | `test(core): add invitation tests` |
 | `chore` | Maintenance and dependencies | `chore(deps): update expo` |
@@ -125,7 +122,6 @@ Pull request titles are checked automatically, and a pull request can't be merge
 | `desktop` | The Electron desktop shell |
 | `core` | Shared logic: data, queries, validation and permissions |
 | `backend` | The server |
-| `specs` | Specs and the project constitution |
 | `docs` | Documentation |
 | `ci` | Continuous integration and automation |
 | `deps` | Dependencies |
